@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Desk Setup Viewer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <aside class="panel">
+      <h1>Desk Setup Viewer</h1>
+
+      <label for="width">Desk width <output id="width-value">140 cm</output></label>
+      <input id="width" type="range" min="100" max="200" step="10" value="140" />
+
+      <label for="height">Desk height <output id="height-value">74 cm</output></label>
+      <input id="height" type="range" min="65" max="120" step="1" value="74" />
+
+      <fieldset>
+        <legend>Desktop finish</legend>
+        <div class="swatches" id="finishes"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Monitors</legend>
+        <div class="segmented" id="monitors">
+          <button data-count="1">Single</button>
+          <button data-count="2" class="active">Dual</button>
+          <button data-count="3">Stacked</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Lighting</legend>
+        <div class="segmented" id="lighting">
+          <button data-mode="day" class="active">Day</button>
+          <button data-mode="night">Night</button>
+        </div>
+      </fieldset>
+
+      <p class="hint">Drag to orbit. Scroll to zoom.</p>
+    </aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

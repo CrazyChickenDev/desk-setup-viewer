@@ -1,0 +1,120 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1c1c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+#scene {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.panel {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  width: 260px;
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(8px);
+}
+
+.panel h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+output {
+  color: #666;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #ffb400;
+}
+
+fieldset {
+  margin: 12px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.swatches {
+  display: flex;
+  gap: 8px;
+}
+
+.swatches button {
+  width: 32px;
+  height: 32px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.swatches button.active {
+  border-color: #ffb400;
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+
+.segmented {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.segmented button {
+  flex: 1;
+  padding: 7px 0;
+  border: 0;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.segmented button.active {
+  background: #ffb400;
+  font-weight: 600;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .panel {
+    top: auto;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
